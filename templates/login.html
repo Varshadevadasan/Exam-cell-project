@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exam Cell Login</title>
+</head>
+<body style="text-align: center; padding-top: 50px; font-family: Arial; background-color: #f4f4f4;">
+    <div style="background: white; display: inline-block; padding: 30px; border-radius: 10px; box-shadow: 0px 4px 10px rgba(0,0,0,0.1);">
+        <h2 style="color: #333;">Exam Cell Login</h2>
+        <p style="color: #666; font-size: 0.9em;">New Project - Python Edition</p>
+        
+        <form action="/login_process" method="POST">
+            <input type="text" name="uname" placeholder="Username (admin)" style="padding: 10px; width: 200px;" required><br><br>
+            <input type="password" name="psw" placeholder="Password (1234)" style="padding: 10px; width: 200px;" required><br><br>
+            <button type="submit" style="background-color: #007bff; color: white; border: none; padding: 10px 25px; border-radius: 5px; cursor: pointer; font-weight: bold;">
+                LOGIN
+            </button>
+        </form>
+<hr>
+    
+    <div style="margin-top: 20px;">
+        <h3>Faculty Login</h3>
+        <p style="color: #666; font-size: 0.8em;">Use the credentials from phpMyAdmin</p>
+        <form action="/faculty_login_process" method="POST">
+            <input type="email" name="email" placeholder="Gmail ID (arun@gmail.com)" style="padding: 8px; width: 80%; margin-bottom: 10px;" required>
+            <input type="password" name="password" placeholder="Password (7561)" style="padding: 8px; width: 80%; margin-bottom: 10px;" required>
+            <br>
+            <button type="submit" style="background-color: #28a745; color: white; padding: 10px 20px; border: none; cursor: pointer;">
+                FACULTY LOGIN
+            </button>
+        </form>
+    </div>
+
+    <hr>
+
+    <div style="margin-top: 20px;">
+        <p>Are you a Student?</p>
+        <a href="/student_login_page" style="padding: 10px; background-color: #6c757d; color: white; text-decoration: none; display: inline-block;">
+            GO TO STUDENT LOGIN
+        </a>
+
+    </div>
+</body>
+</html>

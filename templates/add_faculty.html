@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h2>Register New Faculty</h2>
+    <form action="/save_faculty" method="POST">
+        <input type="text" name="f_id" placeholder="Faculty ID (e.g. 102)" required><br><br>
+        <input type="text" name="name" placeholder="Full Name" required><br><br>
+        <input type="email" name="email" placeholder="Gmail ID" required><br><br>
+        <input type="password" name="pass" placeholder="Setup Password" required><br><br>
+        <input type="text" name="dept" placeholder="Department" required><br><br>
+        <button type="submit">SAVE FACULTY MEMBER</button>
+    </form>
+    <br>
+    <a href="/dashboard">Back to Admin Dashboard</a>
+</body>
+</html>
